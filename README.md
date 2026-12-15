@@ -10,11 +10,11 @@ A Codex skill that turns quarterly filings into a visual income statement and th
 
 ## Install in Codex
 
-For access across projects, run these commands in a terminal with [GitHub CLI](https://cli.github.com/) installed and signed in to an account with access to this private repository.
+For access across projects, run these commands in a terminal with Git installed.
 
 ```sh
 mkdir -p "$HOME/.agents/skills"
-gh repo clone TilyZuo/analyze-company-earnings "$HOME/.agents/skills/analyze-company-earnings"
+git clone https://github.com/TilyZuo/analyze-company-earnings.git "$HOME/.agents/skills/analyze-company-earnings"
 ```
 
 In Codex, type `$` and select `analyze-company-earnings`. If it doesn't appear, restart Codex. [Codex skills documentation](https://developers.openai.com/codex/skills/)
